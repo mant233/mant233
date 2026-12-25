@@ -1,4 +1,7 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/skyline.png">
+  <img width="100%" src="./assets/skyline.gif" alt="Hi there! I'm mant233 👋">
+</picture>
 
 <!--
 **mant233/mant233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

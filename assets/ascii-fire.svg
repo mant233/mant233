@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">ASCII campfire</title>
+  <desc id="desc">A warm, animated campfire rendered with terminal characters.</desc>
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="heat" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffcf70"/><stop offset=".55" stop-color="#ff6a35"/><stop offset="1" stop-color="#c92d2d"/>
+    </linearGradient>
+    <clipPath id="screen"><rect x="18" y="48" width="924" height="294" rx="8"/></clipPath>
+  </defs>
+  <rect width="960" height="360" rx="12" fill="#07090d"/>
+  <rect x="1.5" y="1.5" width="957" height="357" rx="11" fill="none" stroke="#30343b" stroke-width="3"/>
+  <rect x="18" y="16" width="924" height="24" rx="5" fill="#171a20"/>
+  <circle cx="34" cy="28" r="4" fill="#ff5f57"/><circle cx="49" cy="28" r="4" fill="#febc2e"/><circle cx="64" cy="28" r="4" fill="#28c840"/>
+  <text x="480" y="32" text-anchor="middle" fill="#757b86" font-family="monospace" font-size="12">mant233@night — ~/campfire</text>
+  <g clip-path="url(#screen)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1">
+    <rect x="18" y="48" width="924" height="294" fill="#080b10"/>
+    <g fill="#263b38" opacity=".8">
+      <text x="34" y="116">  /\          /\                         /\</text>
+      <text x="34" y="130"> /##\        /##\          /\           /##\</text>
+      <text x="34" y="144">/####\      /####\        /##\         /####\</text>
+      <text x="34" y="158">  ||          ||          ####           ||</text>
+      <text x="34" y="172">  ||          ||           ||            ||</text>
+      <text x="34" y="186">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</text>
+    </g>
+    <g fill="#355148" opacity=".7">
+      <text x="46" y="224">  /\</text><text x="46" y="238"> /##\</text><text x="46" y="252">/####\</text><text x="50" y="266"> ||</text>
+      <text x="820" y="216"> /\</text><text x="820" y="230">/##\</text><text x="820" y="244">####</text><text x="824" y="258"> ||</text>
+    </g>
+    <g fill="#ff4b2f" filter="url(#glow)">
+      <text x="300" y="248">              .  .</text>
+      <text x="286" y="262">           .  :  .  .</text>
+      <text x="272" y="276">         . :  .::. : .</text>
+      <text x="258" y="290">       . :  .::::.  : .</text>
+      <text x="244" y="304">     . :  .::::::.  : .</text>
+      <text x="230" y="318">   . :  .::::::::::.  : .</text>
+    </g>
+    <g fill="#ffb13b" filter="url(#glow)">
+      <text x="326" y="248">       .  .</text>
+      <text x="312" y="262">      .:  :.</text>
+      <text x="298" y="276">     .:::.::.</text>
+      <text x="284" y="290">    .:::::::.</text>
+      <text x="270" y="304">   .:::::::::.</text>
+      <text x="256" y="318">  .:::::::::::.</text>
+    </g>
+    <g fill="#ffe7a0" filter="url(#glow)">
+      <text x="350" y="262">  .  .</text><text x="336" y="276"> .:..:.</text><text x="322" y="290">.::::::.</text><text x="308" y="304">::::::::</text><text x="294" y="318">:::::::::.</text>
+    </g>
+    <g fill="#ff7b36" font-size="15">
+      <text x="448" y="284">/\\</text><text x="458" y="302">||</text><text x="438" y="318">/==\\</text>
+      <text x="490" y="292">\\/</text><text x="482" y="318">\\==/</text>
+    </g>
+    <g fill="#ffcf70" font-size="12">
+      <text x="394" y="232">*</text><text x="544" y="244">+</text><text x="408" y="198">·</text><text x="558" y="180">·</text><text x="620" y="222">✦</text>
+    </g>
+    <g fill="#ff9b52" font-size="12">
+      <text x="210" y="332">$ ./keep-the-fire-burning</text><text x="674" y="332">█</text>
+    </g>
+    <g fill="#ff6a35" opacity=".9">
+      <text x="390" y="188">·</text><text x="440" y="162">·</text><text x="520" y="202">·</text>
+    </g>
+  </g>
+  <g fill="#ffb13b" font-family="monospace" font-size="18" text-anchor="middle" filter="url(#glow)">
+    <text x="398" y="248"><animate attributeName="opacity" values=".25;1;.4;.9;.25" dur="1.1s" repeatCount="indefinite"/>.</text>
+    <text x="550" y="202"><animate attributeName="y" values="202;190;180" dur="2.7s" repeatCount="indefinite"/>·</text>
+    <text x="430" y="168"><animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>✦</text>
+  </g>
+  <g fill="#ff783d" font-family="monospace" font-size="13" font-weight="700">
+    <text x="272" y="304"><animate attributeName="fill" values="#ff783d;#ffd36a;#ff4b2f;#ff783d" dur=".9s" repeatCount="indefinite"/>.</text>
+    <text x="522" y="304"><animate attributeName="fill" values="#ff4b2f;#ffcf70;#ff783d;#ff4b2f" dur="1.3s" repeatCount="indefinite"/>:</text>
+  </g>
+</svg>

@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./assets/pixel-night.gif" width="100%" alt="Pixel-art city at night as several shooting stars cross the sky">
+  <img src="./assets/aperture-el.gif" width="100%" alt="Aperture Laboratories logo rendered as a glowing yellow EL sign">
 </div>
